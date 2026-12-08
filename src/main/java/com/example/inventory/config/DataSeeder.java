@@ -44,8 +44,8 @@ public class DataSeeder implements CommandLineRunner {
     @Transactional
     public void run(String... args) {
         if (users.count() > 0) return;
-        UserAccount admin = users.save(new UserAccount("Nusrat Jahan", "admin@ims.local", encoder.encode("admin123"), Role.ADMIN));
-        users.save(new UserAccount("Rafi Ahmed", "staff@ims.local", encoder.encode("staff123"), Role.STAFF));
+        UserAccount admin = users.save(new UserAccount("Vladimir Putin", "admin@ims.local", encoder.encode("admin123"), Role.ADMIN));
+        users.save(new UserAccount("Donald Trump", "staff@ims.local", encoder.encode("staff123"), Role.STAFF));
 
         Category[] cat = {
             categories.save(new Category("Stationery", "Paper, pens and desk supplies")),
